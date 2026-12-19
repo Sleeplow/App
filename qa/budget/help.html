@@ -53,9 +53,10 @@
     <ol>
       <li><strong>Bienvenue</strong> — présentation de l'app.</li>
       <li><strong>Fonctionnalités</strong> — aperçu des capacités clés (projections, import bancaire, objectifs, iCloud). Vous pouvez activer le <strong>verrou biométrique</strong> (Face ID / Touch ID) directement depuis cette page.</li>
-      <li><strong>Notifications</strong> — choisissez les alertes que vous souhaitez recevoir : rappels de paiements, résumé hebdomadaire (chaque dimanche) et bilan mensuel (1er du mois).</li>
-      <li><strong>Prêt&nbsp;!</strong> — appuyez sur <strong>«&nbsp;Commencer&nbsp;»</strong> pour entrer dans l'app, ou sur <strong>«&nbsp;Configurer la langue&nbsp;»</strong> pour choisir entre Français, English ou la langue de votre appareil avant de démarrer.</li>
+      <li><strong>Notifications</strong> — choisissez les alertes que vous souhaitez recevoir : rappels de paiements, résumé hebdomadaire (chaque dimanche) et bilan mensuel (1er du mois), ces deux derniers avec Budget Pro.</li>
+      <li><strong>Prêt&nbsp;!</strong> — appuyez sur <strong>«&nbsp;Commencer&nbsp;»</strong> pour entrer dans l'app.</li>
     </ol>
+    <p>La barre du bas affiche cinq icônes, sans nom&nbsp;: <strong>Tableau de bord</strong> (graphique en secteurs), <strong>Transactions</strong> (éclair), <strong>Revenus</strong> (flèche vers le bas), <strong>Dépenses</strong> (flèche vers le haut) et <strong>Paramètres</strong> (roue dentée). VoiceOver annonce le nom de chaque onglet.</p>
     <p>Après l'onboarding, des catégories et un compte de départ sont créés automatiquement. Ajoutez ensuite vos revenus récurrents (salaire, allocations…) et vos dépenses récurrentes (loyer, abonnements…).</p>
     <div class="highlight">Vos données se synchronisent automatiquement sur tous vos appareils Apple via iCloud — aucune configuration nécessaire.</div>
   </div>
@@ -99,7 +100,7 @@
     <h2><span class="emoji">📊</span> Tableau de bord</h2>
     <p>L'onglet <strong>Tableau de bord</strong> est votre vue d'ensemble financière. Il regroupe :</p>
     <ul>
-      <li><strong>Solde total</strong> — somme des soldes de tous vos comptes. Une ligne de tendance indique votre flux net mensuel (ex. : ↑ +250,00 $ / mois) pour savoir si votre solde progresse ou recule.</li>
+      <li><strong>Solde total</strong> — vos actifs moins vos dettes, soit le même montant que le <strong>Patrimoine net</strong> du résumé des comptes. Une ligne de tendance indique votre flux net mensuel (ex. : ↑ +250,00 $ / mois) pour savoir si votre solde progresse ou recule.</li>
       <li><strong>Revenus / mois</strong> — total de vos revenus ramenés à un mois (toutes fréquences confondues).</li>
       <li><strong>Dépenses / mois</strong> — idem pour vos dépenses.</li>
       <li><strong>Flux net / mois</strong> — différence revenus − dépenses.</li>
@@ -107,6 +108,7 @@
 
     <h3>Projection à 6 mois</h3>
     <p>Le graphique montre l'évolution prévue de votre solde sur les 6 prochains mois en tenant compte de toutes vos transactions récurrentes. Utilisez le menu <strong>«&nbsp;Compte&nbsp;»</strong> en haut à droite de la carte pour filtrer la projection par compte et visualiser l'évolution d'un compte spécifique.</p>
+    <p>La projection part de demain&nbsp;: les échéances d'aujourd'hui sont déjà comptées dans le solde quand Auto Suivi est actif.</p>
 
     <h3>Top 5 dépenses</h3>
     <p>Les cinq dépenses récurrentes dont l'impact mensuel est le plus élevé.</p>
@@ -290,7 +292,7 @@
     </ul>
 
     <h3>Auto Suivi</h3>
-    <p>Quand <strong>Auto Suivi</strong> est activé, l'app ajuste automatiquement les soldes de vos comptes en fonction des transactions récurrentes passées depuis votre dernière mise à jour manuelle.</p>
+    <p>Activez l'interrupteur <strong>«&nbsp;Auto Suivi actif&nbsp;»</strong> de l'onglet Transactions. Ensuite, chaque fois que vous ouvrez cet onglet, l'app retire ou ajoute à vos comptes les échéances récurrentes tombées depuis son dernier passage, <strong>celles d'aujourd'hui comprises</strong>, et les inscrit dans l'Historique. Les échéances antérieures à la mise en marche ne sont pas rattrapées.</p>
 
     <h3>Transactions rapides (Quick TX)</h3>
     <p>Les Quick TX servent à enregistrer rapidement une dépense ou un revenu ponctuel <strong>sans date planifiée</strong> — utile pour un achat imprévu en caisse.</p>
@@ -384,13 +386,7 @@
 
     <h3>Langue de l'interface</h3>
     <p>L'application est entièrement disponible en <strong>français et en anglais</strong> — tous les menus, boutons, étiquettes et notifications sont traduits.</p>
-    <p>Accédez à <strong>Paramètres › Langue / Language</strong> pour choisir la langue d'affichage :</p>
-    <ul>
-      <li><strong>Système (appareil)</strong> (par défaut) — utilise la langue configurée sur votre iPhone.</li>
-      <li><strong>Français</strong> — force l'affichage en français.</li>
-      <li><strong>English</strong> — force l'affichage en anglais.</li>
-    </ul>
-    <p>Ce réglage est indépendant de la langue de votre appareil, pratique si vous utilisez votre téléphone dans une langue mais préférez gérer votre budget dans une autre.</p>
+    <p>Par défaut, l'app suit la langue de votre iPhone. Pour utiliser Budget dans une autre langue que celle du téléphone, touchez <strong>Paramètres › Langue</strong>&nbsp;: la ligne ouvre la page de Budget dans les Réglages de l'iPhone, où vous choisissez la langue de l'app sous <strong>Langue</strong>. Le choix ne vaut que pour Budget&nbsp;; le reste de l'iPhone garde sa langue.</p>
 
     <h3>Format de date</h3>
     <p>Choisissez votre format d'affichage des dates dans <strong>Paramètres › Format de date</strong> :</p>
@@ -599,11 +595,11 @@
       <li>Sur l'écran d'accueil (ou l'écran verrouillé), appuyez longuement sur une zone vide.</li>
       <li>Appuyez sur le bouton <strong>+</strong> en haut à gauche.</li>
       <li>Recherchez <strong>Budget</strong> dans la liste.</li>
-      <li>Choisissez le widget souhaité : <strong>Budget</strong> (flux net mensuel), <strong>Transactions à venir</strong> (compteur d'échéances configurables) ou <strong>Budget Lock Screen</strong> (écran verrouillé), puis appuyez sur <strong>«&nbsp;Ajouter le widget&nbsp;»</strong>.</li>
+      <li>Choisissez le widget souhaité : <strong>Budget</strong> (flux net mensuel), <strong>Transactions à venir</strong> (compteur d'échéances configurables) ou <strong>Budget (écran verrouillé)</strong>, puis appuyez sur <strong>«&nbsp;Ajouter le widget&nbsp;»</strong>.</li>
     </ol>
 
     <h3>Langue du widget</h3>
-    <p>Les widgets utilisent automatiquement la <strong>même langue que celle choisie dans l'app</strong> (Paramètres › Langue). Si vous passez de français à anglais dans l'app, les widgets se mettent à jour immédiatement.</p>
+    <p>Les widgets utilisent automatiquement la <strong>même langue que l'app</strong> (voir «&nbsp;Langue de l'interface&nbsp;» dans les Paramètres). Après un changement de langue, ils la prennent dès que vous rouvrez l'app.</p>
 
     <div class="highlight">Les widgets se mettent à jour automatiquement chaque fois que vous ouvrez l'app ou modifiez vos données financières.</div>
   </div>
@@ -675,7 +671,7 @@
 
     <h3>Texte plus grand (Dynamic Type)</h3>
     <ul>
-      <li><strong>Plus aucune taille de texte figée.</strong> Le solde total, les illustrations des écrans d'accueil, le badge de partage, la pastille de comptage et la coche du sélecteur de couleur suivent désormais le réglage de taille du texte.</li>
+      <li><strong>Plus aucune taille de texte figée.</strong> Le solde total, les illustrations des écrans d'accueil, la pastille de comptage et la coche du sélecteur de couleur suivent désormais le réglage de taille du texte.</li>
       <li><strong>Les lignes se réorganisent</strong> aux tailles d'accessibilité : le montant passe sous la description au lieu d'être écrasé contre le bord droit.</li>
       <li><strong>Les noms et descriptions ne sont plus tronqués</strong> à une seule ligne : ils passent sur deux lignes plutôt que de disparaître.</li>
     </ul>
@@ -685,7 +681,7 @@
     <ul>
       <li><strong>En mode clair</strong>, les montants et les états colorés utilisent désormais des teintes assombries qui dépassent 5,4 fois le contraste. La couleur reste reconnaissable — un montant négatif est toujours rouge — mais devient lisible au soleil, sur un écran fatigué, ou avec une vue diminuée.</li>
       <li><strong>En mode sombre</strong>, rien ne change : les couleurs d'Apple y étaient déjà largement au-dessus du seuil.</li>
-      <li>Les grandes illustrations décoratives (écrans d'accueil, écran de partage) gardent leurs couleurs d'origine : elles ne portent aucune information.</li>
+      <li>Les grandes illustrations décoratives des écrans d'accueil gardent leurs couleurs d'origine : elles ne portent aucune information.</li>
     </ul>
 
     <h3>Réduire la transparence, réduire les animations</h3>
@@ -724,7 +720,7 @@
     <p>Une <strong>dépense normale</strong> est planifiée et récurrente — elle sert aux projections et au tableau de bord. Une <strong>Quick TX</strong> est un achat immédiat et ponctuel : elle met à jour le solde du compte instantanément sans affecter les projections futures.</p>
 
     <h3>Qu'est-ce que l'Auto Suivi ?</h3>
-    <p>L'Auto Suivi détecte les transactions récurrentes dont la date est passée depuis votre dernière mise à jour manuelle, et ajuste les soldes de vos comptes en conséquence automatiquement.</p>
+    <p>Une fois activé dans l'onglet Transactions, l'Auto Suivi applique aux soldes de vos comptes les échéances récurrentes tombées depuis son dernier passage, celles d'aujourd'hui comprises, chaque fois que vous ouvrez cet onglet. Il les inscrit aussi dans l'Historique.</p>
 
     <h3>Comment revoir le tutoriel d'introduction ?</h3>
     <p>Allez dans <strong>Paramètres › À propos › Revoir l'introduction</strong>.</p>
@@ -764,9 +760,10 @@
     <ol>
       <li><strong>Welcome</strong> — introduction to the app.</li>
       <li><strong>Features</strong> — overview of key capabilities (projections, bank import, goals, iCloud). You can enable the <strong>biometric lock</strong> (Face ID / Touch ID) directly from this page.</li>
-      <li><strong>Notifications</strong> — choose which alerts you'd like to receive: payment reminders, weekly summary (every Sunday), and monthly report (1st of the month).</li>
-      <li><strong>Ready!</strong> — tap <strong>"Get Started"</strong> to enter the app, or <strong>"Configure Language"</strong> to choose between French, English, or your device language before you begin.</li>
+      <li><strong>Notifications</strong> — choose which alerts you'd like to receive: payment reminders, weekly summary (every Sunday), and monthly report (1st of the month), the last two with Budget Pro.</li>
+      <li><strong>Ready!</strong> — tap <strong>"Get Started"</strong> to enter the app.</li>
     </ol>
+    <p>The bottom bar shows five icons, without labels: <strong>Dashboard</strong> (pie chart), <strong>Transactions</strong> (lightning bolt), <strong>Income</strong> (down arrow), <strong>Expenses</strong> (up arrow) and <strong>Settings</strong> (gear). VoiceOver reads out each tab's name.</p>
     <p>After onboarding, default categories and an opening account are created automatically. Then add your recurring income (salary, benefits…) and recurring expenses (rent, subscriptions…).</p>
     <div class="highlight">Your data syncs automatically across all your Apple devices via iCloud — no configuration required.</div>
   </div>
@@ -810,7 +807,7 @@
     <h2><span class="emoji">📊</span> Dashboard</h2>
     <p>The <strong>Dashboard</strong> tab is your financial overview. It shows:</p>
     <ul>
-      <li><strong>Total balance</strong> — sum of all your account balances. A trend line shows your monthly net flow (e.g. ↑ +$250.00 / month) so you know whether your balance is growing or shrinking.</li>
+      <li><strong>Total balance</strong> — your assets minus your debts, the same amount as the <strong>Net Worth</strong> in the account summary. A trend line shows your monthly net flow (e.g. ↑ +$250.00 / month) so you know whether your balance is growing or shrinking.</li>
       <li><strong>Income / month</strong> — all your revenues normalized to a monthly amount.</li>
       <li><strong>Expenses / month</strong> — same, for your expenses.</li>
       <li><strong>Net flow / month</strong> — income minus expenses.</li>
@@ -818,6 +815,7 @@
 
     <h3>6-Month Projection</h3>
     <p>The chart shows your predicted balance over the next 6 months, based on all your recurring transactions. Use the <strong>Account</strong> menu in the top-right corner of the card to filter the projection by account and see how a specific account balance is expected to evolve.</p>
+    <p>The projection starts tomorrow: today's due items are already counted in the balance when Auto-Track is on.</p>
 
     <h3>Top 5 Expenses</h3>
     <p>The five recurring expenses with the highest monthly impact.</p>
@@ -1001,7 +999,7 @@
     </ul>
 
     <h3>Auto-Track</h3>
-    <p>When <strong>Auto-Track</strong> is enabled, the app automatically adjusts your account balances based on recurring transactions that have passed since your last manual update.</p>
+    <p>Turn on the <strong>"Auto-Track Active"</strong> switch in the Transactions tab. From then on, each time you open that tab, the app applies to your accounts the recurring items that came due since its last pass, <strong>today's included</strong>, and records them in History. Items due before you turned it on are not caught up.</p>
 
     <h3>Quick Transactions (Quick TX)</h3>
     <p>Quick TX lets you instantly record an unplanned expense or income <strong>without a scheduled date</strong> — handy for an unexpected purchase.</p>
@@ -1095,13 +1093,7 @@
 
     <h3>Display Language</h3>
     <p>The app is fully available in <strong>French and English</strong> — all menus, buttons, labels and notifications are translated.</p>
-    <p>Go to <strong>Settings › Langue / Language</strong> to choose the display language:</p>
-    <ul>
-      <li><strong>Système (appareil) / System (device)</strong> (default) — uses the language set on your iPhone.</li>
-      <li><strong>Français</strong> — forces French.</li>
-      <li><strong>English</strong> — forces English.</li>
-    </ul>
-    <p>This setting is independent of your device language — useful if you use your phone in one language but prefer to manage your budget in another.</p>
+    <p>By default, the app follows your iPhone's language. To use Budget in a different language from your phone, tap <strong>Settings › Language</strong>: the row opens Budget's page in the iPhone Settings app, where you pick the app's language under <strong>Language</strong>. The choice applies to Budget only; the rest of your iPhone keeps its language.</p>
 
     <h3>Date Format</h3>
     <p>Choose your preferred date display format in <strong>Settings › Date Format</strong>:</p>
@@ -1314,7 +1306,7 @@
     </ol>
 
     <h3>Widget Language</h3>
-    <p>Widgets automatically use the <strong>same language as your in-app setting</strong> (Settings › Language). If you switch from French to English in the app, the widgets update immediately.</p>
+    <p>Widgets automatically use the <strong>same language as the app</strong> (see "Display Language" in Settings). After a language change, they pick it up as soon as you reopen the app.</p>
 
     <div class="highlight">Widgets update automatically every time you open the app or modify your financial data.</div>
   </div>
@@ -1386,7 +1378,7 @@
 
     <h3>Larger text (Dynamic Type)</h3>
     <ul>
-      <li><strong>No more fixed text sizes.</strong> The total balance, the onboarding illustrations, the sharing badge, the count pill and the colour picker checkmark now follow your text size setting.</li>
+      <li><strong>No more fixed text sizes.</strong> The total balance, the onboarding illustrations, the count pill and the colour picker checkmark now follow your text size setting.</li>
       <li><strong>Rows reflow</strong> at accessibility text sizes: the amount moves below the description instead of being squeezed against the right edge.</li>
       <li><strong>Names and descriptions are no longer clipped</strong> to a single line: they wrap onto two lines rather than disappearing.</li>
     </ul>
@@ -1396,7 +1388,7 @@
     <ul>
       <li><strong>In light mode</strong>, amounts and coloured states now use darker shades that exceed 5.4 times the contrast. The colour stays recognisable — a negative amount is still red — but becomes readable in sunlight, on a tired screen, or with reduced vision.</li>
       <li><strong>In dark mode</strong>, nothing changes: Apple's colours were already well above the threshold there.</li>
-      <li>Large decorative illustrations (onboarding, sharing screen) keep their original colours: they carry no information.</li>
+      <li>Large decorative onboarding illustrations keep their original colours: they carry no information.</li>
     </ul>
 
     <h3>Reduce Transparency, Reduce Motion</h3>
@@ -1435,7 +1427,7 @@
     <p>A <strong>regular expense</strong> is planned and recurring — it drives your projections and dashboard. A <strong>Quick TX</strong> is an immediate, one-off purchase: it updates your account balance instantly without affecting future projections.</p>
 
     <h3>What is Auto-Track?</h3>
-    <p>Auto-Track detects recurring transactions whose dates have passed since your last manual balance update, and adjusts your account balances accordingly — automatically.</p>
+    <p>Once turned on in the Transactions tab, Auto-Track applies to your account balances the recurring items that came due since its last pass, today's included, each time you open that tab. It also records them in History.</p>
 
     <h3>How do I replay the introduction?</h3>
     <p>Go to <strong>Settings › About › Replay Introduction</strong>.</p>
